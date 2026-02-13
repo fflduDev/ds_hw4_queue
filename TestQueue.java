@@ -3,7 +3,7 @@ public class TestQueue {
 	public static void main(String[] args) 
 	{
 				
-		Queue<Integer> q = new QueueRef<>();
+		Queue<Integer> q = new QueueArrayTODO<>();
 		
 		q.enqueue(3); q.enqueue(4); q.enqueue(8); 
 		q.enqueue(0); q.enqueue(2); q.enqueue(9);
@@ -48,7 +48,7 @@ public class TestQueue {
 	
 	String [] tokens = {"hello", "bye", "green", "house", "desk", "freedom", "element", "automobile"};
 	
-	Queue<String> qs = new QueueArray<>();
+	Queue<String> qs = new QueueArrayTODO<>();
 	
 	qs.display();
 	
